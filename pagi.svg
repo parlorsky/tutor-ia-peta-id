@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="750" viewBox="0 0 952 750" role="img" aria-labelledby="judul info" xml:lang="id" font-family="Arial,Helvetica,sans-serif">
+  <title id="judul">Kampung Dua Tepi · kondisi pagi</title>
+  <desc id="info">Peta fiktif dari A ke D. Setiap kotak bersisi 1 cm pada peta asli. Koordinat dalam cm: A (0, 0), B (3, 0), C (6, 0), D (9, 0), E (3, 2), F (6, 2), G (3, -4), H (6, -4). Jalan dua arah: AB, BC, CD, BE, EF, FC, BG, GH, HC, AG, HD. BC ditutup.</desc>
+  <rect width="952" height="750" rx="28" fill="#fffdf7" />
+  <text x="36" y="49" fill="#153657" font-size="30" font-weight="600" text-anchor="start">Kampung Dua Tepi</text>
+  <text x="916" y="47" fill="#08655d" font-size="20" font-weight="600" text-anchor="end">PAGI   /   A → D</text>
+  <rect x="36" y="78" width="880" height="590" fill="#f3f4e7" rx="14" />
+  <rect x="435" y="78" width="82" height="590" fill="#b6dff4" />
+  <line x1="116" y1="78" x2="116" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="196" y1="78" x2="196" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="276" y1="78" x2="276" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="356" y1="78" x2="356" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="436" y1="78" x2="436" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="516" y1="78" x2="516" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="596" y1="78" x2="596" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="676" y1="78" x2="676" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="756" y1="78" x2="756" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="836" y1="78" x2="836" y2="668" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="36" y1="138" x2="916" y2="138" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="36" y1="218" x2="916" y2="218" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="36" y1="298" x2="916" y2="298" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="36" y1="378" x2="916" y2="378" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="36" y1="458" x2="916" y2="458" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="36" y1="538" x2="916" y2="538" stroke="#c9d7cb" stroke-width="1" />
+  <line x1="36" y1="618" x2="916" y2="618" stroke="#c9d7cb" stroke-width="1" />
+  <text x="476" y="466" fill="#235074" font-size="17" font-weight="600" text-anchor="middle">Sungai</text>
+  <line x1="116" y1="298" x2="356" y2="298" stroke="#fffdf7" stroke-width="15" />
+  <line x1="116" y1="298" x2="356" y2="298" stroke="#153657" stroke-width="7" id="AB" />
+  <line x1="356" y1="298" x2="596" y2="298" stroke="#a33326" stroke-width="6" stroke-dasharray="11 9" id="BC" />
+  <line x1="596" y1="298" x2="836" y2="298" stroke="#fffdf7" stroke-width="15" />
+  <line x1="596" y1="298" x2="836" y2="298" stroke="#153657" stroke-width="7" id="CD" />
+  <line x1="356" y1="298" x2="356" y2="138" stroke="#fffdf7" stroke-width="15" />
+  <line x1="356" y1="298" x2="356" y2="138" stroke="#153657" stroke-width="7" id="BE" />
+  <line x1="356" y1="138" x2="596" y2="138" stroke="#fffdf7" stroke-width="15" />
+  <line x1="356" y1="138" x2="596" y2="138" stroke="#153657" stroke-width="7" id="EF" />
+  <line x1="596" y1="138" x2="596" y2="298" stroke="#fffdf7" stroke-width="15" />
+  <line x1="596" y1="138" x2="596" y2="298" stroke="#153657" stroke-width="7" id="FC" />
+  <line x1="356" y1="298" x2="356" y2="618" stroke="#fffdf7" stroke-width="15" />
+  <line x1="356" y1="298" x2="356" y2="618" stroke="#153657" stroke-width="7" id="BG" />
+  <line x1="356" y1="618" x2="596" y2="618" stroke="#fffdf7" stroke-width="15" />
+  <line x1="356" y1="618" x2="596" y2="618" stroke="#153657" stroke-width="7" id="GH" />
+  <line x1="596" y1="618" x2="596" y2="298" stroke="#fffdf7" stroke-width="15" />
+  <line x1="596" y1="618" x2="596" y2="298" stroke="#153657" stroke-width="7" id="HC" />
+  <line x1="116" y1="298" x2="356" y2="618" stroke="#fffdf7" stroke-width="15" />
+  <line x1="116" y1="298" x2="356" y2="618" stroke="#153657" stroke-width="7" id="AG" />
+  <line x1="596" y1="618" x2="836" y2="298" stroke="#fffdf7" stroke-width="15" />
+  <line x1="596" y1="618" x2="836" y2="298" stroke="#153657" stroke-width="7" id="HD" />
+  <circle cx="476" cy="298" r="23" fill="#fffdf7" />
+  <line x1="463" y1="285" x2="489" y2="311" stroke="#a33326" stroke-width="6" />
+  <line x1="489" y1="285" x2="463" y2="311" stroke="#a33326" stroke-width="6" />
+  <rect x="421" y="329" width="110" height="32" rx="8" fill="#fffdf7" />
+  <text x="476" y="351" fill="#a33326" font-size="16" font-weight="600" text-anchor="middle">DITUTUP</text>
+  <circle id="A" cx="116" cy="298" r="23" stroke="#08655d" stroke-width="4" fill="#fffdf7" />
+  <text x="116" y="306" fill="#08655d" font-size="24" font-weight="600" text-anchor="middle">A</text>
+  <circle id="B" cx="356" cy="298" r="23" stroke="#153657" stroke-width="4" fill="#fffdf7" />
+  <text x="356" y="306" fill="#153657" font-size="24" font-weight="600" text-anchor="middle">B</text>
+  <circle id="C" cx="596" cy="298" r="23" stroke="#153657" stroke-width="4" fill="#fffdf7" />
+  <text x="596" y="306" fill="#153657" font-size="24" font-weight="600" text-anchor="middle">C</text>
+  <circle id="D" cx="836" cy="298" r="23" stroke="#08655d" stroke-width="4" fill="#fffdf7" />
+  <text x="836" y="306" fill="#08655d" font-size="24" font-weight="600" text-anchor="middle">D</text>
+  <circle id="E" cx="356" cy="138" r="23" stroke="#153657" stroke-width="4" fill="#fffdf7" />
+  <text x="356" y="146" fill="#153657" font-size="24" font-weight="600" text-anchor="middle">E</text>
+  <circle id="F" cx="596" cy="138" r="23" stroke="#153657" stroke-width="4" fill="#fffdf7" />
+  <text x="596" y="146" fill="#153657" font-size="24" font-weight="600" text-anchor="middle">F</text>
+  <circle id="G" cx="356" cy="618" r="23" stroke="#153657" stroke-width="4" fill="#fffdf7" />
+  <text x="356" y="626" fill="#153657" font-size="24" font-weight="600" text-anchor="middle">G</text>
+  <circle id="H" cx="596" cy="618" r="23" stroke="#153657" stroke-width="4" fill="#fffdf7" />
+  <text x="596" y="626" fill="#153657" font-size="24" font-weight="600" text-anchor="middle">H</text>
+  <text x="116" y="257" fill="#08655d" font-size="19" font-weight="600" text-anchor="middle">Pasar</text>
+  <text x="836" y="257" fill="#08655d" font-size="19" font-weight="600" text-anchor="middle">Sekolah</text>
+  <line x1="849" y1="155" x2="849" y2="206" stroke="#153657" stroke-width="3" />
+  <path d="M849 140 L839 165 L849 160 L859 165 Z" fill="#153657" />
+  <text x="849" y="126" fill="#153657" font-size="20" font-weight="600" text-anchor="middle">U</text>
+  <text x="36" y="717" fill="#153657" font-size="19" font-weight="600" text-anchor="start">1 kotak = 1 cm pada peta asli = 25 m</text>
+  <line x1="653" y1="709" x2="813" y2="709" stroke="#153657" stroke-width="7" />
+  <line x1="653" y1="699" x2="653" y2="719" stroke="#153657" stroke-width="3" />
+  <line x1="733" y1="699" x2="733" y2="719" stroke="#153657" stroke-width="3" />
+  <line x1="813" y1="699" x2="813" y2="719" stroke="#153657" stroke-width="3" />
+  <text x="834" y="716" fill="#153657" font-size="19" font-weight="600" text-anchor="start">50 m</text>
+</svg>

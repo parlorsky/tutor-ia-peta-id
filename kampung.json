@@ -1,0 +1,13 @@
+{
+  "skala": 2500,
+  "titik_cm": {
+    "A": [0, 0], "B": [3, 0], "C": [6, 0], "D": [9, 0],
+    "E": [3, 2], "F": [6, 2], "G": [3, -4], "H": [6, -4]
+  },
+  "ruas": ["AB", "BC", "CD", "BE", "EF", "FC", "BG", "GH", "HC", "AG", "HD"],
+  "kasus": {
+    "pagi": {"awal": "A", "tujuan": "D", "tutup": ["BC"]},
+    "siang": {"awal": "B", "tujuan": "D", "tutup": ["BC", "EF"]},
+    "banjir": {"awal": "A", "tujuan": "D", "tutup": ["BC", "EF", "GH"]}
+  }
+}
